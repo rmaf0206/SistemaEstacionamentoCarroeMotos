@@ -9,10 +9,10 @@ namespace Estacionamento
             decimal taxa = valor * 0.02m;
             decimal total = valor + taxa;
 
-            Console.WriteLine("Pagamento via Cartão");
+            Console.WriteLine("\nPagamento via Cartão");
             Console.WriteLine($"Valor original: R$ {valor:F2}");
-            Console.WriteLine($"Taxa de 2%: R$ {taxa:F2}");
-            Console.WriteLine($"Total a pagar: R$ {total:F2}");
+            Console.WriteLine($"Taxa administrativa (2%): R$ {taxa:F2}");
+            Console.WriteLine($"Total pago: R$ {total:F2}");
         }
     }
 }

@@ -6,19 +6,14 @@ namespace Estacionamento
     {
         public void FinalizarPagamento(decimal valor)
         {
-            Console.WriteLine("Pagamento em Dinheiro");
+            Console.WriteLine("\nPagamento em Dinheiro");
             Console.WriteLine($"Valor a pagar: R$ {valor:F2}");
 
-            Console.Write("Digite o valor entregue: R$ ");
-            decimal valorEntregue = decimal.Parse(Console.ReadLine());
+            Console.Write("Digite o valor entregue: ");
+            decimal entregue = decimal.Parse(Console.ReadLine());
 
-            if (valorEntregue < valor)
-            {
-                Console.WriteLine("Valor insuficiente. Pagamento não realizado.");
-                return;
-            }
+            decimal troco = entregue - valor;
 
-            decimal troco = valorEntregue - valor;
             Console.WriteLine($"Troco: R$ {troco:F2}");
         }
     }
